@@ -1,12 +1,13 @@
-# Book Discovery
+<h1>Book Discovery</h1>
 
 Book Discovery is a responsive website built with vanilla JavaScript, with book data fetched from the [Open Library API](https://openlibrary.org/developers/api).  
 Users can explore current trending books, discover books across different genres, view detailed book information and build their own personal library by saving books that interest them.
 
-<p align="center">
+<h2 align="center">
   <a href="https://book-discovery-six.vercel.app">
-    🌐 <strong>Live Demo</strong>
+    💻Live Demo
   </a>
+</h2>
 
 - [Preview](#preview)
 - [Features](#features)
